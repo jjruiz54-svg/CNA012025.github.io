@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resumen Ejecutivo — Factores 6 y 8 | Acuerdo 01 de 2025 CNA</title>
+<style>
+  :root {
+    --azul: #1F3864;
+    --azul2: #2E5496;
+    --azul-claro: #4472C4;
+    --gris: #F2F4F8;
+    --gris2: #D9DDE8;
+    --gris3: #595959;
+    --verde: #1A7A4A;
+    --blanco: #FFFFFF;
+    --sombra: 0 2px 12px rgba(31,56,100,0.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #EEF1F7;
+    color: #222;
+    display: flex;
+    min-height: 100vh;
+  }
+
+  /* ── SIDEBAR ── */
+  #sidebar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 270px;
+    height: 100vh;
+    background: var(--azul);
+    color: #fff;
+    overflow-y: auto;
+    z-index: 100;
+    padding-bottom: 40px;
+  }
+  #sidebar .logo {
+    padding: 20px 22px 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+  #sidebar .logo .logos-row {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 12px;
+  }
+  #sidebar .logo .logos-row svg { flex-shrink: 0; }
+  #sidebar .logo .logo-divider {
+    width: 1px; height: 36px; background: rgba(255,255,255,0.25); flex-shrink: 0;
+  }
+  #sidebar .logo .sigla {
+    font-size: 11px; letter-spacing: 2px; color: rgba(255,255,255,0.6); text-transform: uppercase;
+  }
+  #sidebar .logo h2 {
+    font-size: 15px; font-weight: 700; margin-top: 4px; line-height: 1.3;
+  }
+  #sidebar nav { padding: 18px 0; }
+  #sidebar nav a {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 22px;
+    color: rgba(255,255,255,0.82);
+    text-decoration: none;
+    font-size: 13px;
+    border-left: 3px solid transparent;
+    transition: all .2s;
+  }
+  #sidebar nav a:hover, #sidebar nav a.active {
+    background: rgba(255,255,255,0.10);
+    border-left-color: #4FC3F7;
+    color: #fff;
+  }
+  #sidebar nav .nav-section {
+    padding: 14px 22px 4px;
+    font-size: 10px; letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.40);
+    text-transform: uppercase;
+  }
+  #sidebar nav .sub { padding-left: 38px; font-size: 12px; }
+
+  /* ── MAIN ── */
+  main {
+    margin-left: 270px;
+    flex: 1;
+    padding: 0 0 60px;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, var(--azul) 0%, var(--azul2) 100%);
+    color: #fff;
+    padding: 52px 52px 44px;
+  }
+  .hero .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: 28px; font-weight: 800; line-height: 1.25;
+    max-width: 700px;
+    margin-bottom: 14px;
+  }
+  .hero p { font-size: 15px; opacity: .82; max-width: 650px; line-height: 1.6; }
+  .hero .meta {
+    margin-top: 28px;
+    display: flex; gap: 32px; flex-wrap: wrap;
+  }
+  .hero .meta-item { display: flex; flex-direction: column; }
+  .hero .meta-item .label { font-size: 10px; letter-spacing: 1px; opacity: .55; text-transform: uppercase; }
+  .hero .meta-item .value { font-size: 14px; font-weight: 600; margin-top: 2px; }
+
+  /* CONTENT */
+  .content { padding: 40px 52px; }
+
+  /* FACTOR HEADER */
+  .factor-header {
+    background: var(--azul);
+    color: #fff;
+    border-radius: 10px;
+    padding: 28px 34px;
+    margin-bottom: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+  .factor-header::before {
+    content: '';
+    position: absolute; top: 0; right: 0;
+    width: 220px; height: 100%;
+    background: rgba(255,255,255,0.04);
+    clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%);
+  }
+  .factor-header .num {
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    opacity: .6; margin-bottom: 8px;
+  }
+  .factor-header h2 {
+    font-size: 20px; font-weight: 700; line-height: 1.3; max-width: 680px;
+  }
+  .factor-header .desc {
+    margin-top: 14px;
+    font-size: 13.5px;
+    opacity: .82;
+    line-height: 1.7;
+    max-width: 720px;
+  }
+
+  /* IMPLICACIONES CARD */
+  .impl-card {
+    background: #E8F0FE;
+    border-left: 4px solid var(--azul2);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 20px 0 28px;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: #1a2a4a;
+  }
+  .impl-card strong { display: block; margin-bottom: 6px; color: var(--azul); font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+
+  /* ACCORDION */
+  .accordion { margin-bottom: 14px; border-radius: 10px; overflow: hidden; box-shadow: var(--sombra); }
+  .accordion-header {
+    background: var(--blanco);
+    border: 1px solid var(--gris2);
+    padding: 18px 22px;
+    display: flex; align-items: center; justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 10px;
+    transition: background .2s;
+  }
+  .accordion.open .accordion-header {
+    background: var(--gris);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-color: var(--azul2);
+  }
+  .accordion-header:hover { background: var(--gris); }
+  .accordion-header .char-num {
+    background: var(--azul);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 4px 10px;
+    margin-right: 14px;
+    white-space: nowrap;
+  }
+  .accordion-header .char-title {
+    font-size: 14px; font-weight: 600; color: var(--azul); flex: 1;
+  }
+  .accordion-header .chevron {
+    color: var(--azul2); font-size: 18px; margin-left: 12px;
+    transition: transform .25s;
+  }
+  .accordion.open .chevron { transform: rotate(180deg); }
+  .accordion-body {
+    display: none;
+    background: #fff;
+    border: 1px solid var(--gris2);
+    border-top: none;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 24px 26px;
+  }
+  .accordion.open .accordion-body { display: block; }
+
+  .char-desc {
+    font-size: 13.5px; line-height: 1.7; color: #333;
+    border-bottom: 1px solid var(--gris2);
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+  }
+
+  /* TABLA */
+  h3.section-label {
+    font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--azul2); font-weight: 700; margin-bottom: 10px;
+  }
+  table.indicadores {
+    width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 20px;
+  }
+  table.indicadores thead th {
+    background: var(--azul); color: #fff;
+    padding: 10px 14px; text-align: left;
+    font-weight: 600; font-size: 12px;
+  }
+  table.indicadores tbody tr:nth-child(even) { background: var(--gris); }
+  table.indicadores tbody td {
+    padding: 10px 14px; border-bottom: 1px solid var(--gris2);
+    line-height: 1.55; vertical-align: top;
+  }
+  table.indicadores tbody td:first-child {
+    font-weight: 700; color: var(--azul2); width: 90px; white-space: nowrap;
+  }
+
+  /* EVIDENCIAS */
+  .evidencias {
+    background: #F0FFF6;
+    border: 1px solid #A8D5B8;
+    border-radius: 8px;
+    padding: 16px 20px;
+    font-size: 13px;
+  }
+  .evidencias strong { color: var(--verde); display: block; margin-bottom: 8px; }
+  .evidencias ul { padding-left: 18px; }
+  .evidencias ul li { margin-bottom: 6px; line-height: 1.55; }
+
+  /* SECTION SEPARATOR */
+  .sep {
+    height: 1px; background: var(--gris2);
+    margin: 40px 0;
+  }
+
+  /* ── ANÁLISIS COMPARATIVO ── */
+  .comp-section { margin: 48px 0; }
+  .comp-title {
+    font-size: 22px; font-weight: 800; color: var(--azul);
+    margin-bottom: 6px;
+  }
+  .comp-subtitle {
+    font-size: 13.5px; color: var(--gris3); line-height: 1.6; margin-bottom: 28px; max-width: 700px;
+  }
+
+  /* Venn visual */
+  .venn-wrap {
+    display: flex; align-items: stretch; gap: 0;
+    margin-bottom: 36px; border-radius: 12px; overflow: hidden;
+    box-shadow: var(--sombra);
+  }
+  .venn-col {
+    flex: 1; padding: 24px 22px; background: #fff;
+  }
+  .venn-col.f6 { background: linear-gradient(135deg, #1F3864 0%, #2E5496 100%); }
+  .venn-col.f8 { background: linear-gradient(135deg, #1A5276 0%, #1A7A4A 100%); }
+  .venn-col.centro { background: #E8F0FE; flex: 0.8; display: flex; flex-direction: column; align-items: center; justify-content: center; border-left: 3px dashed #B0C4DE; border-right: 3px dashed #B0C4DE; }
+  .venn-col .venn-tag {
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(255,255,255,0.6); margin-bottom: 6px; font-weight: 600;
+  }
+  .venn-col .venn-titulo {
+    font-size: 15px; font-weight: 800; color: #fff; margin-bottom: 14px; line-height: 1.3;
+  }
+  .venn-col.centro .venn-titulo { color: var(--azul); font-size: 13px; text-align: center; margin-bottom: 10px; }
+  .venn-col .venn-item {
+    display: flex; gap: 8px; align-items: flex-start; margin-bottom: 9px;
+  }
+  .venn-col .venn-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.5);
+    margin-top: 4px; flex-shrink: 0;
+  }
+  .venn-col .venn-text {
+    font-size: 12.5px; color: rgba(255,255,255,0.88); line-height: 1.5;
+  }
+  .venn-col.centro .venn-dot { background: var(--azul2); }
+  .venn-col.centro .venn-text { color: #1a2a4a; }
+  .venn-icon { font-size: 28px; margin-bottom: 8px; }
+
+  /* Convergencias grid */
+  .conv-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    margin-bottom: 36px;
+  }
+  .conv-card {
+    background: #fff; border-radius: 10px;
+    border-top: 4px solid var(--azul2);
+    padding: 18px 18px 16px;
+    box-shadow: var(--sombra);
+  }
+  .conv-card .conv-icon { font-size: 22px; margin-bottom: 8px; }
+  .conv-card .conv-h { font-size: 13px; font-weight: 700; color: var(--azul); margin-bottom: 6px; }
+  .conv-card .conv-p { font-size: 12.5px; color: #444; line-height: 1.6; }
+
+  /* Divergencias tabla visual */
+  .div-table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    border-radius: 10px; overflow: hidden; box-shadow: var(--sombra);
+    margin-bottom: 36px;
+  }
+  .div-table thead th {
+    padding: 13px 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.5px;
+  }
+  .div-table thead th.dim { background: #fff; color: var(--azul); border-right: 2px solid var(--gris2); }
+  .div-table thead th.f6h { background: var(--azul); color: #fff; text-align: center; }
+  .div-table thead th.f8h { background: #1A5276; color: #fff; text-align: center; }
+  .div-table tbody tr:nth-child(odd) td { background: #F8F9FC; }
+  .div-table tbody tr:nth-child(even) td { background: #fff; }
+  .div-table tbody td {
+    padding: 12px 16px; font-size: 12.5px; line-height: 1.55;
+    border-bottom: 1px solid var(--gris2); vertical-align: top;
+  }
+  .div-table tbody td.dim {
+    font-weight: 700; color: var(--azul); font-size: 11.5px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+    border-right: 2px solid var(--gris2); width: 160px;
+    background: #EEF1F7 !important;
+  }
+  .div-table .badge-f6 {
+    display: inline-block; background: var(--azul); color: #fff;
+    border-radius: 4px; padding: 2px 8px; font-size: 10px; font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .div-table .badge-f8 {
+    display: inline-block; background: #1A5276; color: #fff;
+    border-radius: 4px; padding: 2px 8px; font-size: 10px; font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .highlight-box {
+    background: linear-gradient(135deg, #FFF9E6 0%, #FFF3CC 100%);
+    border: 1px solid #F0D060;
+    border-left: 4px solid #D4A017;
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 28px 0;
+    font-size: 13px; line-height: 1.65; color: #3A2800;
+  }
+  .highlight-box strong { color: #7A4F00; display: block; margin-bottom: 6px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+
+  /* RESPONSIVE */
+  @media(max-width:900px){
+    #sidebar { width: 220px; }
+    main { margin-left: 220px; }
+    .hero, .content { padding-left: 28px; padding-right: 28px; }
+  }
+  @media print {
+    #sidebar { display: none; }
+    main { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<nav id="sidebar">
+  <div class="logo">
+    <!-- Logos institucionales -->
+    <div class="logos-row">
+      <img src="data:image/png;base64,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" alt="SINFONI" width="46" height="46" style="border-radius:8px; flex-shrink:0; object-fit:contain; background:rgba(255,255,255,0.08);">
+      <div class="logo-divider"></div>
+      <img src="data:image/jpeg;base64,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Z2n1GBZNdprtIteoGqttPWVpaljKyWixgh6tQPII3sjd7u2BB6VtSdFqdZ87v6ym2w1rv5TdQjyWUg7wPHny4Y8Q3dr9dphXm+20ami1LFsYFQ/V7wasY8jmRgcOUDJo6L6dDVrBqrGZKq3KEr1LV4UdUEA4HHDeznPugfNi33X7mn6561L6q12U4sYJfuLWrHO6BvZJHHgIEn0fFqazVUPe9qpXSU3yCVDG0kNjgW8cZI3c8oFlgICAgICAgICAgICAgICB5trDAqwBBBBBGQQeBBHdAr79DdIwCsbWVf8ALRr7GWr+GCeGOXHPCBsX9GqWd3V7q+sO9Ytdz1o7dpKg8Ce3GMwJkCBC6zovp3drFa2pn42dTdZULD3uFOCfGB81PRbTsd4NbWSq1ua7rK+sVRgdZg+UccM84GZOjmlDIwrACUtpwv6hqY5IKnn28fEwMWj6L6et0fNris5qSy6x0qPYUVjgEdndAy19HtOtFumAbq7SxYbxzl/OweyBk2hsSm7q+sBPVAhcMRwZd057+EDT0vRPTVlADaUQhlqa52qDjk24TjOePdnjiBms6N6coEG+pWx7UdLGWxGsJZ91hxwc8uUDLsnYVOmZ3r3y9gUWM7s7OVLEMxbt8oj7BAk4CAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgf/9k=" alt="UCC" width="46" height="46" style="border-radius:8px; flex-shrink:0; object-fit:contain; background:rgba(255,255,255,0.08);">
+    </div>
+    <div class="sigla">CNA · Acuerdo 01 de 2025</div>
+    <h2>Resumen Ejecutivo<br>Factores 6 y 8</h2>
+  </div>
+  <nav>
+    <a href="#portada">📋 Presentación</a>
+    <div class="nav-section">Factor 6 — Institucional</div>
+    <a href="#f6">Factor 6 — Visión general</a>
+    <a href="#c20" class="sub">Característica 20</a>
+    <a href="#c21" class="sub">Característica 21</a>
+    <a href="#c22" class="sub">Característica 22</a>
+    <div class="nav-section">Factor 8 — Programas</div>
+    <a href="#f8">Factor 8 — Visión general</a>
+    <a href="#c30" class="sub">Característica 30</a>
+    <a href="#c31" class="sub">Característica 31</a>
+    <a href="#c32" class="sub">Característica 32</a>
+    <a href="#c33" class="sub">Característica 33</a>
+    <a href="#c34" class="sub">Característica 34</a>
+    <a href="#c35" class="sub">Característica 35</a>
+    <div class="nav-section">Análisis Comparativo</div>
+    <a href="#convergencias">🔁 Convergencias y Divergencias</a>
+    <div class="nav-section">Resumen</div>
+    <a href="#tabla-resumen">📊 Tabla de indicadores</a>
+  </nav>
+</nav>
+
+<!-- MAIN -->
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="portada">
+    <!-- Logos en hero -->
+    <div style="display:flex; align-items:center; gap:18px; margin-bottom:22px; flex-wrap:wrap;">
+
+      <!-- SINFONI hero -->
+      <div style="display:flex; align-items:center; gap:10px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.2); border-radius:10px; padding:10px 16px;">
+        <img src="data:image/png;base64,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" alt="SINFONI" height="48" style="object-fit:contain; border-radius:6px;">
+        <div>
+          <div style="font-size:15px; font-weight:800; color:#E0F7FA; letter-spacing:0.5px;">SINFONI</div>
+          <div style="font-size:9.5px; color:rgba(255,255,255,0.65); line-height:1.3;">Sistema de información<br>para la Investigación</div>
+        </div>
+      </div>
+
+      <div style="width:1px; height:44px; background:rgba(255,255,255,0.2); flex-shrink:0;"></div>
+
+      <!-- UCC hero -->
+      <div style="display:flex; align-items:center; gap:10px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.2); border-radius:10px; padding:10px 16px;">
+        <img src="data:image/jpeg;base64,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Z2n1GBZNdprtIteoGqttPWVpaljKyWixgh6tQPII3sjd7u2BB6VtSdFqdZ87v6ym2w1rv5TdQjyWUg7wPHny4Y8Q3dr9dphXm+20ami1LFsYFQ/V7wasY8jmRgcOUDJo6L6dDVrBqrGZKq3KEr1LV4UdUEA4HHDeznPugfNi33X7mn6561L6q12U4sYJfuLWrHO6BvZJHHgIEn0fFqazVUPe9qpXSU3yCVDG0kNjgW8cZI3c8oFlgICAgICAgICAgICAgICB5trDAqwBBBBBGQQeBBHdAr79DdIwCsbWVf8ALRr7GWr+GCeGOXHPCBsX9GqWd3V7q+sO9Ytdz1o7dpKg8Ce3GMwJkCBC6zovp3drFa2pn42dTdZULD3uFOCfGB81PRbTsd4NbWSq1ua7rK+sVRgdZg+UccM84GZOjmlDIwrACUtpwv6hqY5IKnn28fEwMWj6L6et0fNris5qSy6x0qPYUVjgEdndAy19HtOtFumAbq7SxYbxzl/OweyBk2hsSm7q+sBPVAhcMRwZd057+EDT0vRPTVlADaUQhlqa52qDjk24TjOePdnjiBms6N6coEG+pWx7UdLGWxGsJZ91hxwc8uUDLsnYVOmZ3r3y9gUWM7s7OVLEMxbt8oj7BAk4CAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgf/9k=" alt="Universidad Cooperativa de Colombia" height="48" style="object-fit:contain; border-radius:6px;">
+        <div>
+          <div style="font-size:13px; font-weight:800; color:#E3F2FD; letter-spacing:0.3px;">Universidad Cooperativa</div>
+          <div style="font-size:13px; font-weight:800; color:#E3F2FD;">de Colombia</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="badge">Acuerdo 01 de 2025 — CNA Colombia</div>
+    <h1>Resumen Ejecutivo: Factores 6 y 8<br>Lineamientos de Acreditación en Alta Calidad</h1>
+    <p>Análisis detallado de las características, aspectos por evaluar e indicadores de los Factores 6 (nivel institucional — Capítulo 3) y Factor 8 (nivel de programa — Capítulo 1), orientado a la preparación de evidencias y planes de mejoramiento institucional.</p>
+    <div class="meta">
+      <div class="meta-item"><span class="label">Organismo</span><span class="value">Consejo Nacional de Acreditación (CNA)</span></div>
+      <div class="meta-item"><span class="label">Norma</span><span class="value">Acuerdo 01 de 2025</span></div>
+      <div class="meta-item"><span class="label">Audiencia</span><span class="value">Alta Dirección Universitaria</span></div>
+      <div class="meta-item"><span class="label">Elaborado</span><span class="value">Junio 2026</span></div>
+    </div>
+  </section>
+
+  <div class="content">
+
+    <!-- ════════════════════════════ FACTOR 6 ════════════════════════════ -->
+    <div id="f6" class="factor-header">
+      <div class="num">Factor 6 · Capítulo 3 · Nivel Institucional</div>
+      <h2>Aportes de la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural al entorno</h2>
+      <div class="desc">Una institución de alta calidad, de acuerdo con su naturaleza jurídica, identidad, misión y tipología, se reconoce por tener procesos sobresalientes de formación para la investigación, el espíritu crítico y la creación, y por sus aportes al conocimiento científico, el desarrollo tecnológico, la innovación, la transferencia y el desarrollo cultural, en todo su ámbito de influencia. Asimismo, evidencia su responsabilidad social a través del impacto de sus contribuciones sociales, científicas, tecnológicas, culturales, de innovación, de creación artística y cultural en la sociedad y de su compromiso con una sociedad ambientalmente sostenible.</div>
+    </div>
+
+    <div class="impl-card">
+      <strong>🎯 Implicación estratégica para la institución</strong>
+      Este factor evalúa el posicionamiento científico, tecnológico y cultural de la institución como un todo. La preparación de evidencias requiere articular el sistema de investigación institucional, los resultados del SNCTEI, la política de innovación y los impactos demostrados en el entorno. Es clave sistematizar los productos de investigación reconocidos por MinCiencias y vincularlos con los procesos de formación y la proyección social institucional.
+    </div>
+
+    <!-- C20 -->
+    <div id="c20" class="accordion open">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 20</span>
+        <span class="char-title">Resultados de las acciones de formación para la investigación, creación e innovación en coherencia con sus capacidades, procesos y proyecto educativo institucional</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">La institución aplica políticas y estrategias para la inserción de los estudiantes en las dinámicas de generación, apropiación, sistematización y transferencia de conocimientos. Para ello, cuenta con mecanismos efectivos para fomentar en los estudiantes un pensamiento creativo, crítico y con capacidad de comprender los procesos de investigación, innovación, creación e investigación-creación artística y cultural y del desarrollo tecnológico en diversos contextos.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar la institución</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>31</td>
+              <td>Evidencia de los resultados de la política que incentivan la participación de la comunidad de estudiantes en las actividades de formación para la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural.</td>
+              <td>Documentar el número y tipo de estudiantes vinculados a grupos, semilleros o proyectos de investigación; mostrar la evolución en el periodo de observación.</td>
+            </tr>
+            <tr>
+              <td>32</td>
+              <td>Identifica y sistematiza los resultados de la formación para la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural de la comunidad de estudiantes.</td>
+              <td>Presentar productos concretos (ponencias, publicaciones, patentes, obras, prototipos) generados por estudiantes; sistema de registro y seguimiento.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Política institucional de formación para la investigación aprobada y vigente.</li>
+            <li>Número de semilleros y grupos de investigación con participación estudiantil activa.</li>
+            <li>Sistema de registro de productos de investigación estudiantil (ponencias, artículos, patentes, obras artísticas).</li>
+            <li>Indicadores de evolución en la participación estudiantil en investigación durante el periodo de observación.</li>
+            <li>Convenios o proyectos que vinculen estudiantes a actividades de investigación-creación.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C21 -->
+    <div id="c21" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 21</span>
+        <span class="char-title">Procesos de investigación, desarrollo tecnológico, innovación, creación e investigación-creación artística y cultural en coherencia con las capacidades, procesos y el proyecto educativo institucional</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">La institución evidencia los procesos de producción académica, investigativa, de desarrollo tecnológico, innovación y de creación. Las políticas institucionales se traducen en acciones concretas que incluyen el fomento y la evaluación de la actividad investigativa de los profesores, la difusión de sus productos, el apoyo a proyectos y la estructura organizacional para el desarrollo de estas actividades, en coherencia con el proyecto educativo institucional.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar la institución</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>33</td>
+              <td>Evalúa la implementación, consolidación y evolución de los procesos y de los recursos para el desarrollo de actividades de investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural, reconocidas por el Sistema Nacional de Ciencia, Tecnología e Innovación.</td>
+              <td>Mostrar grupos de investigación clasificados en MinCiencias, proyectos financiados, laboratorios y centros de investigación; evolución en el periodo evaluado.</td>
+            </tr>
+            <tr>
+              <td>34</td>
+              <td>Demuestra resultados y logros de las políticas y acciones de fomento y evaluación de las actividades de investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural.</td>
+              <td>Publicaciones indexadas, patentes, registros de software, obras artísticas reconocidas, proyectos financiados por entidades externas; impacto en el SNCTEI.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Clasificación de grupos de investigación en el SNCTEI (MinCiencias) — categorías A1, A, B, C y D.</li>
+            <li>Producción académica: artículos en revistas indexadas, libros, capítulos, patentes, software, obras artísticas.</li>
+            <li>Recursos institucionales asignados a I+D+i: presupuesto, laboratorios, plataformas, personal de apoyo.</li>
+            <li>Convocatorias internas y externas a las que ha participado la institución.</li>
+            <li>Política de propiedad intelectual y resultados de su aplicación.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C22 -->
+    <div id="c22" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 22</span>
+        <span class="char-title">Identificación de los logros alcanzados e impactos generados derivados de los procesos de investigación, desarrollo tecnológico, innovación, creación e investigación-creación artística y cultural</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">La institución da cuenta de la coherencia de los resultados, logros alcanzados e impactos generados en el periodo de observación, con las capacidades, procesos y declaraciones incluidas en su proyecto educativo institucional. Se busca evidenciar cómo los resultados de la investigación y la creación influyen en la formación de estudiantes y en las actividades de extensión y proyección social.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar la institución</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>35</td>
+              <td>Identifica y evalúa los resultados, logros e impactos de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural en coherencia con sus capacidades, procesos y el proyecto educativo institucional.</td>
+              <td>Presentar impactos medibles: citaciones, transferencia de tecnología, spin-offs, reconocimientos nacionales e internacionales; coherencia con el PEI.</td>
+            </tr>
+            <tr>
+              <td>36</td>
+              <td>Demuestra los efectos de los resultados, logros e impactos de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural en los procesos de formación y en las actividades de extensión y proyección social.</td>
+              <td>Mostrar cómo la investigación retroalimenta los currículos, fortalece la formación de profesores y se articula con la proyección social institucional.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Informe de impacto de la investigación: transferencia al sector productivo, políticas públicas influenciadas, reconocimientos.</li>
+            <li>Mecanismos de retroalimentación de la investigación hacia el currículo: actualizaciones de planes de estudio basadas en investigación.</li>
+            <li>Proyectos de extensión o proyección social derivados de investigaciones institucionales.</li>
+            <li>Análisis comparativo entre metas de investigación del PEI y resultados obtenidos.</li>
+            <li>Spin-offs, empresas derivadas o acuerdos de licencia tecnológica.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sep"></div>
+
+    <!-- ════════════════════════════ FACTOR 8 ════════════════════════════ -->
+    <div id="f8" class="factor-header" style="background: linear-gradient(135deg, #1a5276 0%, #2e5496 100%);">
+      <div class="num">Factor 8 · Capítulo 1 · Nivel de Programa Académico</div>
+      <h2>Aportes de la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural, asociados al programa académico</h2>
+      <div class="desc">Un programa académico de alta calidad demuestra que contribuye a la formación de un espíritu investigativo, artístico, creativo e innovador, que favorece en el estudiante una aproximación crítica y permanente al estado del arte en las áreas del conocimiento del programa. Promueve un pensamiento autónomo, crítico y ético que permite la identificación y formulación de problemas con alternativas de solución, y evidencia el impacto en la sociedad de sus contribuciones científicas, tecnológicas, culturales y de innovación.</div>
+    </div>
+
+    <div class="impl-card">
+      <strong>🎯 Implicación estratégica para el programa</strong>
+      Este factor evalúa la capacidad investigativa asociada a cada programa académico específico. Requiere demostrar la vinculación directa de profesores del programa con el SNCTEI, la coherencia de las líneas de investigación con el proyecto educativo del programa, y los resultados concretos en formación investigativa de los estudiantes. La clave es la articulación entre producción académica, currículo y proyección social del programa.
+    </div>
+
+    <!-- C30 -->
+    <div id="c30" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 30</span>
+        <span class="char-title">Capacidades y procesos para la consolidación de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural en el programa académico</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico demuestra que los profesores realizan actividades de investigación, desarrollo tecnológico, innovación o creación, reconocidas por el Sistema Nacional de Ciencia y Tecnología, y cuenta con condiciones y recursos institucionales para el desarrollo de dichas actividades.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>43</td>
+              <td>Evalúa la consolidación y la evolución de las condiciones y los recursos para el desarrollo de actividades de investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural, de los profesores del programa, reconocidas por el Sistema Nacional de Ciencia, Tecnología e Innovación.</td>
+              <td>Número de profesores del programa vinculados a grupos reconocidos en MinCiencias; recursos disponibles (laboratorios, bases de datos, financiación); evolución en el tiempo.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Listado de profesores del programa con actividad investigativa reconocida en el SNCTEI.</li>
+            <li>Clasificación y categoría de los grupos de investigación asociados al programa.</li>
+            <li>Infraestructura de investigación disponible para el programa: laboratorios, centros, equipos, bases de datos.</li>
+            <li>Financiamiento obtenido para proyectos de investigación del programa (interno y externo).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C31 -->
+    <div id="c31" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 31</span>
+        <span class="char-title">Identificación de los resultados, logros e impactos de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural en los diferentes contextos del programa</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico evidencia que los productos resultantes de la investigación, el desarrollo tecnológico, la innovación y la creación enriquecen los aspectos curriculares, fortalecen la formación de los estudiantes y contribuyen a la actualización y generación de conocimiento o a la solución de problemas de la sociedad, generando nuevos espacios para la renovación permanente de enfoques conceptuales y teóricos.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>44</td>
+              <td>Evidencia los resultados, logros e impactos de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural que contribuyen a la actualización y generación de conocimiento o a la solución de problemas de la sociedad y a la producción intelectual.</td>
+              <td>Productos de nuevo conocimiento: artículos Q1-Q4, libros, capítulos, patentes, software, prototipos; análisis de su impacto en el sector.</td>
+            </tr>
+            <tr>
+              <td>45</td>
+              <td>Evalúa los resultados, logros e impactos de la investigación, el desarrollo tecnológico, la innovación, la creación e investigación creación artística y cultural sobre la formación de los estudiantes.</td>
+              <td>Porcentaje de estudiantes del programa participantes en proyectos de investigación; trabajos de grado derivados de investigaciones; premios académicos obtenidos.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Repositorio de productos de investigación de profesores del programa (artículos, libros, patentes, obras).</li>
+            <li>Indicadores de impacto: citaciones en Scopus/WoS, factor H de investigadores, transferencia tecnológica.</li>
+            <li>Estadísticas de participación estudiantil en proyectos de investigación.</li>
+            <li>Trabajos de grado con calificación meritoria o laureada asociados a líneas de investigación del programa.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C32 -->
+    <div id="c32" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 32</span>
+        <span class="char-title">Coherencia de las líneas de investigación y/o creación y resultados con el proyecto educativo del programa académico</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico demuestra que existe una relación coherente entre las líneas de investigación y los avances alcanzados en el periodo de observación con las declaraciones de su proyecto educativo de programa, articulando los propósitos académicos con las dinámicas investigativas.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>46</td>
+              <td>Articula los propósitos académicos con las dinámicas investigativas desde los productos y actividades asociados a las líneas de investigación con las declaraciones del programa.</td>
+              <td>Mapa de coherencia entre misión del programa, perfil de egreso, competencias formativas y líneas de investigación activas; productos que evidencian esa articulación.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Documento con las líneas de investigación formalmente definidas y aprobadas del programa.</li>
+            <li>Matriz de coherencia: PEP → líneas de investigación → productos obtenidos.</li>
+            <li>Proyectos de investigación activos alineados con las áreas del conocimiento del programa.</li>
+            <li>Evidencia de actualización curricular derivada de resultados de las líneas de investigación.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C33 -->
+    <div id="c33" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 33</span>
+        <span class="char-title">Resultados de la formación para la investigación, desarrollo tecnológico, la innovación y la creación</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico demuestra los resultados de la interacción profesor-estudiante en el desarrollo de capacidades de indagación y búsqueda, pensamiento crítico, creativo e innovador y en la formación en diferentes métodos para la investigación, la innovación y/o la creación artística y cultural, de acuerdo con las características y modalidad del programa académico.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>47</td>
+              <td>Consolida la participación de la comunidad de estudiantes en las actividades de formación para la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural.</td>
+              <td>Registro de grupos, semilleros o espacios de formación investigativa; número de estudiantes vinculados; evidencia de participación activa y resultados obtenidos.</td>
+            </tr>
+            <tr>
+              <td>48</td>
+              <td>Identifica y sistematiza los resultados de la formación para la investigación, la innovación, el desarrollo tecnológico, la creación e investigación-creación artística y cultural de los estudiantes del programa.</td>
+              <td>Portafolio de productos estudiantiles (ponencias, artículos, proyectos, creaciones); repositorio de trabajos de grado con enfoque investigativo; premios o reconocimientos obtenidos.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Listado de semilleros de investigación con estudiantes inscritos y productos generados.</li>
+            <li>Estadísticas de participación estudiantil en proyectos de investigación del programa.</li>
+            <li>Trabajos de grado con enfoque investigativo: artículos publicados, ponencias, patentes.</li>
+            <li>Actas de evaluación de competencias investigativas en el currículo del programa.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C34 -->
+    <div id="c34" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 34</span>
+        <span class="char-title">Demostración del uso de los resultados de investigación en el mejoramiento del programa</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico demuestra cómo los resultados de la investigación, el desarrollo tecnológico, la innovación y/o la creación e investigación-creación artística y cultural se utilizan para el mejoramiento continuo del programa académico.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>49</td>
+              <td>Demuestra el uso de los resultados de investigación, el desarrollo tecnológico, la innovación y/o la creación e investigación-creación artística y cultural en el mejoramiento del programa.</td>
+              <td>Evidencia de decisiones curriculares o pedagógicas basadas en hallazgos investigativos; actas de Comité Curricular que incorporen resultados de investigación; actualizaciones de plan de estudios fundamentadas en investigación propia.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Informe de impacto de la investigación en la reforma o actualización curricular.</li>
+            <li>Actas de reuniones académicas donde se discutieron resultados de investigación para mejora del programa.</li>
+            <li>Casos documentados de innovación pedagógica derivada de proyectos investigativos del programa.</li>
+            <li>Articulación entre los resultados de investigación y el Plan de Mejoramiento Institucional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- C35 -->
+    <div id="c35" class="accordion">
+      <div class="accordion-header" onclick="toggle(this)">
+        <span class="char-num">Car. 35</span>
+        <span class="char-title">Impacto de la investigación y/o la investigación-creación en el contexto en el que se ofrece el programa</span>
+        <span class="chevron">▾</span>
+      </div>
+      <div class="accordion-body">
+        <p class="char-desc">El programa académico da cuenta de los impactos generados en su contexto o entorno, de los resultados alcanzados en el periodo de observación, de los desarrollos de los proyectos de investigación asociados coherentemente a las líneas de investigación manifiestos en su proyecto educativo.</p>
+
+        <h3 class="section-label">Aspectos por evaluar e indicadores</h3>
+        <table class="indicadores">
+          <thead><tr><th>N.°</th><th>Aspecto por evaluar</th><th>Qué debe demostrar el programa</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>50</td>
+              <td>Evalúa la pertinencia y el impacto de los resultados de investigación, el desarrollo tecnológico, la innovación y/o la creación e investigación-creación artística y cultural en los contextos del programa.</td>
+              <td>Estudios de impacto social, tecnológico o científico de los proyectos investigativos; reconocimientos externos; alianzas con sector productivo o social derivadas de resultados de investigación; publicaciones indexadas y transferencia de conocimiento al entorno.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="evidencias">
+          <strong>📁 Evidencias clave a preparar</strong>
+          <ul>
+            <li>Informe de impacto social y científico de los proyectos de investigación del programa.</li>
+            <li>Convenios o alianzas con empresas, entidades gubernamentales o comunidades derivados de la investigación.</li>
+            <li>Publicaciones en revistas indexadas (Scopus, WoS, Publindex) con afiliación al programa.</li>
+            <li>Registros de transferencia tecnológica, patentes, o innovaciones con impacto en el entorno.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /content-section (Factor 8) -->
+
+  <!-- ═══════════════════════════════════════════════════════
+       SECCIÓN: CONVERGENCIAS Y DIVERGENCIAS
+  ═══════════════════════════════════════════════════════ -->
+  <section id="convergencias" style="padding: 40px 40px 50px; background: var(--gris);">
+
+    <div style="max-width: 960px; margin: 0 auto;">
+
+      <h2 style="font-size:22px; font-weight:800; color:var(--azul); margin-bottom:6px; display:flex; align-items:center; gap:10px;">
+        🔁 Convergencias y Divergencias entre Factor 6 y Factor 8
+      </h2>
+      <p style="font-size:13.5px; color:#555; margin-bottom:36px; line-height:1.7;">
+        El <strong>Factor 6</strong> (institucional) y el <strong>Factor 8</strong> (de programa) comparten una misma lógica: demostrar que la investigación es real, activa y con impacto. Sin embargo, difieren en el nivel de análisis y en los actores responsables. A continuación se presenta un análisis didáctico de sus puntos de encuentro y diferencias.
+      </p>
+
+      <!-- ── 1. DIAGRAMA VENN ── -->
+      <h3 style="font-size:15px; font-weight:700; color:var(--azul2); margin-bottom:18px; text-transform:uppercase; letter-spacing:0.5px;">1. Mapa de relación (diagrama Venn)</h3>
+      <div style="display:flex; gap:0; margin-bottom:40px; border-radius:12px; overflow:hidden; box-shadow:var(--sombra);">
+
+        <!-- F6 exclusivo -->
+        <div style="flex:1; background:#1F3864; color:#fff; padding:24px 20px;">
+          <div style="font-size:12px; font-weight:800; letter-spacing:1px; margin-bottom:14px; opacity:0.7;">SOLO FACTOR 6</div>
+          <div style="font-size:11.5px; line-height:1.8;">
+            🏛 Políticas institucionales de I+D+i<br>
+            📊 Reconocimiento en SNCTeI (Colciencias/MinCiencias)<br>
+            🤝 Alianzas estratégicas interinstitucionales<br>
+            🌐 Visibilidad y posicionamiento científico nacional<br>
+            🔗 Redes de cooperación global
+          </div>
+        </div>
+
+        <!-- Zona compartida -->
+        <div style="flex:1; background:#2E5496; color:#fff; padding:24px 20px; text-align:center; border-left:3px solid rgba(255,255,255,0.25); border-right:3px solid rgba(255,255,255,0.25);">
+          <div style="font-size:12px; font-weight:800; letter-spacing:1px; margin-bottom:14px; opacity:0.7;">ZONA COMPARTIDA</div>
+          <div style="font-size:11.5px; line-height:1.8;">
+            ✅ Producción de conocimiento verificable<br>
+            ✅ Articulación investigación–docencia<br>
+            ✅ Formación de capacidades investigativas<br>
+            ✅ Impacto en contexto social y científico<br>
+            ✅ Uso de resultados para mejora continua
+          </div>
+        </div>
+
+        <!-- F8 exclusivo -->
+        <div style="flex:1; background:#1A5276; color:#fff; padding:24px 20px; text-align:right;">
+          <div style="font-size:12px; font-weight:800; letter-spacing:1px; margin-bottom:14px; opacity:0.7;">SOLO FACTOR 8</div>
+          <div style="font-size:11.5px; line-height:1.8;">
+            🎓 Semilleros y formación investigativa estudiantil<br>
+            📚 Líneas de investigación del programa<br>
+            🗂 Coherencia PEP ↔ investigación<br>
+            📈 Resultados académicos por programa<br>
+            🔬 Impacto local del programa en su entorno
+          </div>
+        </div>
+      </div>
+
+      <!-- ── 2. CONVERGENCIAS ── -->
+      <h3 style="font-size:15px; font-weight:700; color:var(--azul2); margin-bottom:18px; text-transform:uppercase; letter-spacing:0.5px;">2. Convergencias — Lo que comparten</h3>
+      <div class="conv-grid" style="margin-bottom:40px;">
+
+        <div class="conv-card">
+          <div class="conv-icon">🎯</div>
+          <div class="conv-h">Mismo propósito evaluativo</div>
+          <div class="conv-p">Ambos factores buscan demostrar que la institución y el programa realizan investigación con rigor, continuidad y resultados verificables en el sistema nacional de ciencia.</div>
+        </div>
+
+        <div class="conv-card">
+          <div class="conv-icon">🔗</div>
+          <div class="conv-h">Articulación investigación–docencia</div>
+          <div class="conv-p">Los dos factores exigen evidenciar cómo los resultados de investigación retroalimentan la docencia: currículos actualizados, contenidos basados en hallazgos propios y formación en espíritu científico.</div>
+        </div>
+
+        <div class="conv-card">
+          <div class="conv-icon">📈</div>
+          <div class="conv-h">Impacto como criterio central</div>
+          <div class="conv-p">No basta producir; hay que demostrar impacto. Ambos factores piden evidencia del efecto generado en el contexto: social, científico, tecnológico o cultural.</div>
+        </div>
+
+        <div class="conv-card">
+          <div class="conv-icon">👥</div>
+          <div class="conv-h">Participación de la comunidad académica</div>
+          <div class="conv-p">Profesores y estudiantes son actores clave en ambos factores. El F6 desde el perfil institucional del profesor-investigador; el F8 desde la formación investigativa del estudiante.</div>
+        </div>
+
+        <div class="conv-card">
+          <div class="conv-icon">📚</div>
+          <div class="conv-h">Producción de conocimiento verificable</div>
+          <div class="conv-p">Artículos, ponencias, patentes, creaciones: los productos de investigación son evidencia requerida en ambos factores, aunque con niveles y actores distintos.</div>
+        </div>
+
+        <div class="conv-card">
+          <div class="conv-icon">♻️</div>
+          <div class="conv-h">Mejora continua basada en investigación</div>
+          <div class="conv-p">Tanto el Factor 6 como el 8 exigen demostrar que los hallazgos investigativos generan cambios reales: en políticas institucionales (F6) y en el currículo del programa (F8).</div>
+        </div>
+
+      </div>
+
+      <!-- ── 3. TABLA COMPARATIVA ── -->
+      <h3 style="font-size:15px; font-weight:700; color:var(--azul2); margin-bottom:18px; text-transform:uppercase; letter-spacing:0.5px;">3. Divergencias — En qué se diferencian</h3>
+      <table class="div-table" style="margin-bottom:40px;">
+        <thead>
+          <tr>
+            <th class="dim">Dimensión</th>
+            <th class="f6h">Factor 6 — Institucional</th>
+            <th class="f8h">Factor 8 — Programa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="dim">Nivel de análisis</td>
+            <td><span class="badge-f6">F6</span> Toda la institución (macro)</td>
+            <td><span class="badge-f8">F8</span> Un programa académico específico (micro)</td>
+          </tr>
+          <tr>
+            <td class="dim">Responsable principal</td>
+            <td>Vicerrectoría de Investigación / SINFONI institucional</td>
+            <td>Director de programa y comité curricular</td>
+          </tr>
+          <tr>
+            <td class="dim">Reconocimiento</td>
+            <td>Grupos e investigadores clasificados en SNCTeI (MinCiencias)</td>
+            <td>Semilleros, tesis y producción estudiantil vinculada al programa</td>
+          </tr>
+          <tr>
+            <td class="dim">Alianzas</td>
+            <td>Redes nacionales e internacionales, convenios interinstitucionales</td>
+            <td>Articulación con el entorno local del programa (empresa, comunidad)</td>
+          </tr>
+          <tr>
+            <td class="dim">Política</td>
+            <td>Políticas generales de CTeI de la universidad</td>
+            <td>Líneas de investigación propias del programa</td>
+          </tr>
+          <tr>
+            <td class="dim">Evidencias clave</td>
+            <td>Convocatorias Colciencias, clasificación de grupos, producción científica institucional</td>
+            <td>Trabajos de grado, semilleros activos, impacto curricular de la investigación</td>
+          </tr>
+          <tr>
+            <td class="dim">Coherencia requerida</td>
+            <td>Misión institucional ↔ política de investigación ↔ aportes al conocimiento</td>
+            <td>PEP del programa ↔ líneas de investigación ↔ resultados académicos</td>
+          </tr>
+          <tr>
+            <td class="dim">Temporalidad</td>
+            <td>Evolución histórica de la capacidad investigativa institucional</td>
+            <td>Período de observación del programa (generalmente 5–7 años)</td>
+          </tr>
+          <tr>
+            <td class="dim">Impacto esperado</td>
+            <td>Posicionamiento científico nacional e internacional de la universidad</td>
+            <td>Pertinencia social y científica del programa en su contexto inmediato</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- ── 4. CADENA DE ARTICULACIÓN ── -->
+      <h3 style="font-size:15px; font-weight:700; color:var(--azul2); margin-bottom:18px; text-transform:uppercase; letter-spacing:0.5px;">4. Cadena de articulación F6 → F8</h3>
+      <p style="font-size:13px; color:#555; margin-bottom:18px; line-height:1.6;">El Factor 6 habilita las condiciones para que el Factor 8 pueda demostrar sus logros. Son complementarios, no paralelos:</p>
+      <div style="display:flex; align-items:stretch; gap:0; margin-bottom:16px; border-radius:10px; overflow:hidden; box-shadow:var(--sombra);">
+
+        <div style="flex:1; background:#1F3864; color:#fff; padding:18px 16px; text-align:center;">
+          <div style="font-size:11px; font-weight:800; letter-spacing:0.8px; margin-bottom:8px; opacity:0.65;">PASO 1</div>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:6px;">Política institucional</div>
+          <div style="font-size:11px; opacity:0.8; line-height:1.5;">La institución define políticas de I+D+i y asigna recursos (Factor 6)</div>
+        </div>
+
+        <div style="width:2px; background:rgba(255,255,255,0.2);"></div>
+
+        <div style="flex:1; background:#2E5496; color:#fff; padding:18px 16px; text-align:center;">
+          <div style="font-size:11px; font-weight:800; letter-spacing:0.8px; margin-bottom:8px; opacity:0.65;">PASO 2</div>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:6px;">Capacidad investigativa</div>
+          <div style="font-size:11px; opacity:0.8; line-height:1.5;">Se forman grupos y semilleros con profesores clasificados (Factor 6 → 8)</div>
+        </div>
+
+        <div style="width:2px; background:rgba(255,255,255,0.2);"></div>
+
+        <div style="flex:1; background:#1A5276; color:#fff; padding:18px 16px; text-align:center;">
+          <div style="font-size:11px; font-weight:800; letter-spacing:0.8px; margin-bottom:8px; opacity:0.65;">PASO 3</div>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:6px;">Líneas de investigación</div>
+          <div style="font-size:11px; opacity:0.8; line-height:1.5;">El programa define sus propias líneas coherentes con el PEP (Factor 8)</div>
+        </div>
+
+        <div style="width:2px; background:rgba(255,255,255,0.2);"></div>
+
+        <div style="flex:1; background:#154360; color:#fff; padding:18px 16px; text-align:center;">
+          <div style="font-size:11px; font-weight:800; letter-spacing:0.8px; margin-bottom:8px; opacity:0.65;">PASO 4</div>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:6px;">Producción y formación</div>
+          <div style="font-size:11px; opacity:0.8; line-height:1.5;">Estudiantes y profesores generan productos con impacto (Factor 8)</div>
+        </div>
+
+        <div style="width:2px; background:rgba(255,255,255,0.2);"></div>
+
+        <div style="flex:1; background:#0D3349; color:#fff; padding:18px 16px; text-align:center;">
+          <div style="font-size:11px; font-weight:800; letter-spacing:0.8px; margin-bottom:8px; opacity:0.65;">PASO 5</div>
+          <div style="font-size:12.5px; font-weight:700; margin-bottom:6px;">Impacto y mejora</div>
+          <div style="font-size:11px; opacity:0.8; line-height:1.5;">Los resultados retroalimentan la institución y el currículo (F6 y F8)</div>
+        </div>
+
+      </div>
+
+    </div><!-- /max-width container -->
+  </section><!-- /convergencias -->
+
+</div><!-- /#main -->
+
+<script>
+function toggle(el) {
+  el.parentElement.classList.toggle('open');
+}
+</script>
+</body>
+</html>
