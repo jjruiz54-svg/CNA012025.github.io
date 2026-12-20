@@ -47,6 +47,13 @@ No requiere build, backend, ni claves de API — funciona abriendo el archivo di
 └── README.md
 ```
 
+## 🗂 Historial de versiones
+
+| Versión | Fecha | Cambios |
+|---|---|---|
+| v1.1 | 2026-12-20 | Se reemplaza «Colciencias» por «MinCiencias» (2 menciones). Se agrega el control de versiones en la página. |
+| v1.0 | 2026-07-04 | Publicación inicial. |
+
 ## 📄 Licencia y uso
 
 Documento de uso interno institucional — Universidad Cooperativa de Colombia. Ajusta esta sección según el alcance de distribución que desees darle (uso interno, público, licencia específica, etc.).
