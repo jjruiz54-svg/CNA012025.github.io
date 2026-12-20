@@ -2,7 +2,7 @@
 
 Reporte ejecutivo interactivo, en un solo archivo HTML, sobre los **Factores 6 y 8** de los lineamientos de acreditación en alta calidad del **Consejo Nacional de Acreditación (CNA)** — Acuerdo 01 de 2025, elaborado para la **Universidad Cooperativa de Colombia**.
 
-🔗 **Demo:** _[pega aquí el link de GitHub Pages una vez publicado]_
+🔗 **Demo:** https://jjruiz54-svg.github.io/CNA012025.github.io/
 
 ---
 
