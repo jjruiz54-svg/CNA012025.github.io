@@ -51,6 +51,7 @@ No requiere build, backend, ni claves de API — funciona abriendo el archivo di
 
 | Versión | Fecha | Cambios |
 |---|---|---|
+| v1.3 | 2026-12-20 | Los títulos «Factor 6 — Institucional» y «Factor 8 — Programas» del menú lateral pasan a color naranja y negrilla. |
 | v1.2 | 2026-12-20 | Se quita del menú lateral el enlace «Tabla de indicadores», que no llevaba a ninguna sección. |
 | v1.1 | 2026-12-20 | Se reemplaza «Colciencias» por «MinCiencias» (2 menciones). Se agrega el control de versiones en la página. |
 | v1.0 | 2026-07-04 | Publicación inicial. |
